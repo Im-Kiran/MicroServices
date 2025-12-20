@@ -19,7 +19,7 @@ jobs:
         distribution: 'temurin'
         cache: maven
 
-    # FIX: We manually enter each folder to run the build
+    # FIX: Manually navigate into each folder to run the build
     - name: Build User Service
       run: |
         cd user-service
